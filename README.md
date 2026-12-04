@@ -1,4 +1,3 @@
-# nyc-yellow-taxi-analysis
 # NYC Yellow Taxi Data Analysis using Databricks and Delta Lake
 
 ## Project Overview
